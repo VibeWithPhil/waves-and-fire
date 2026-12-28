@@ -1378,6 +1378,8 @@ void main() {
   uniform vec2 uLayer;
   // How far the wind has carried the clouds, and how far they have changed.
   uniform vec3 uCarried;
+  // From which value on the ceiling tears open, and how far. Nothing in fair weather.
+  uniform vec2 uGaps;
 
   const float TILE = ${14400 .toFixed(1)};
 
@@ -1386,7 +1388,9 @@ void main() {
   float curled;
 
   float gatheredAt(vec2 at) {
-    float n = textureLod(uVolume, vec3(at / TILE, uCarried.y / TILE), 0.0).a - 0.98 + uCover;
+    vec4 found = textureLod(uVolume, vec3(at / TILE, uCarried.y / TILE), 0.0);
+    float n = found.a - 0.98 + uCover;
+    n -= smoothstep(uGaps.x, uGaps.x + 0.14, found.b) * uGaps.y * (n + 0.05);
     // Rises on where the cloud is already closed, so that a full ceiling still has thick and thin places.
     gathers = clamp(n / 0.75, 0.0, 1.0);
     return clamp(n / 0.42, 0.0, 1.0);
