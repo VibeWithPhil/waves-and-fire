@@ -1,0 +1,179 @@
+{
+ "asset": {
+  "version": "2.0",
+  "copyright": "Authored by Innerscene Corp (innerscene.com). Public domain: dedicated under CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/. Free to use, modify and redistribute for any purpose, with no credit required."
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0,
+    1
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "near",
+   "mesh": 0
+  },
+  {
+   "name": "far",
+   "mesh": 1
+  }
+ ],
+ "meshes": [
+  {
+   "name": "near",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "_PART": 2
+     },
+     "indices": 3
+    }
+   ]
+  },
+  {
+   "name": "far",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "_PART": 6
+     },
+     "indices": 7
+    }
+   ]
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 4682,
+   "type": "VEC3",
+   "min": [
+    -3.642486572265625,
+    -0.9426365494728088,
+    -1.4336258172988892
+   ],
+   "max": [
+    3.5182619094848633,
+    1.9574058055877686,
+    1.4337177276611328
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 4682,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 4682,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 28020,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 952,
+   "type": "VEC3",
+   "min": [
+    -3.641291618347168,
+    -0.9387059211730957,
+    -1.431233286857605
+   ],
+   "max": [
+    3.514472007751465,
+    1.9503796100616455,
+    1.4333761930465698
+   ]
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 952,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 952,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 5700,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 56184,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 56184,
+   "byteLength": 56184,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 112368,
+   "byteLength": 18728,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 131096,
+   "byteLength": 56040,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 187136,
+   "byteLength": 11424,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 198560,
+   "byteLength": 11424,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 209984,
+   "byteLength": 3808,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 213792,
+   "byteLength": 11400,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "orca.bin",
+   "byteLength": 225192
+  }
+ ]
+}

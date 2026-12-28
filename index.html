@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Waves and Fire</title>
+  <link rel="icon" href="/waves-and-fire/assets/mark-BiLPx0AR.svg">
+  <script type="module" crossorigin src="/waves-and-fire/assets/index-De0yuf3V.js"></script>
+  <link rel="stylesheet" crossorigin href="/waves-and-fire/assets/index-Wot6wJRm.css">
+</head>
+<body>
+  <main id="game"></main>
+  <div id="alarm" aria-hidden="true" hidden></div>
+  <section id="foes" aria-label="Enemies near"></section>
+  <div id="feedback" aria-hidden="true"></div>
+  <p id="braced" hidden><span>Braced</span><b id="spared"></b></p>
+  <div id="shield" role="meter" aria-label="Strength to brace" aria-valuemin="0" aria-valuemax="100" hidden><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3L34 8V20C34 29 28 34 20 38C12 34 6 29 6 20V8Z"/></svg><i></i></div>
+  <section id="aim" aria-label="Aim" hidden>
+    <svg viewBox="-240 -60 480 260" aria-hidden="true">
+      <path d="M-150-44Q-182 0-150 44" class="bracket port"/><path d="M150-44Q182 0 150 44" class="bracket starboard"/>
+      <path d="M-136 50h34M136 50h-34M-124 100h22M124 100h-22M-112 150h10M112 150h-10" class="rung"/>
+      <text id="aim-reach" x="-146" y="56"></text>
+      <text id="aim-middle" x="-134" y="106"></text>
+      <text id="aim-near" x="-122" y="156"></text>
+      <g id="aim-mark">
+        <path d="M-92 0l-9-6v12zM92 0l9-6v12z" class="caret"/>
+        <g class="volleys">
+        <circle cx="0" cy="-15" r="8.500" class="volley"/><circle cx="17" cy="2" r="9.500" class="volley"/><circle cx="-15" cy="6" r="10.500" class="volley"/>
+        <circle cx="38" cy="-13" r="8" class="volley"/><circle cx="-37" cy="-10" r="8" class="volley"/>
+        </g>
+        <text id="aim-range" x="136" y="7" class="range"></text>
+      </g>
+    </svg>
+    <p id="aim-colours" hidden><svg viewBox="0 0 24 22" aria-hidden="true"><path d="M12 1.500L22.500 20.500H1.500Z"/><path d="M12 8v6M12 16.800v.400"/></svg>Deception active</p>
+    <p id="aim-state"></p>
+  </section>
+  <div id="waters" role="status"></div>
+  <p id="notice" role="status"></p>
+  <section id="vessel" aria-label="Your ship">
+    <p id="ship-name"></p>
+    <svg id="profile" viewBox="0 0 140 124" aria-hidden="true">
+      <defs>
+        <clipPath id="hull-shape"><path d="M2 84L10 80L13 88C46 95 92 95 116 87L132 82C130 98 124 108 114 118H18C8 110 2 98 2 84Z"/></clipPath>
+        <linearGradient id="sail-light" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe5e2"/><stop offset=".34" stop-color="#5a686d"/><stop offset="1" stop-color="#46545a"/></linearGradient>
+      </defs>
+      <g class="sails" fill="url(#sail-light)">
+        <path d="M24 16H44C48 24 48 30 46 36Q34 33 21 36C25 28 25 22 24 16ZM19 39H47C52 48 52 58 49 66Q33 61 14 66C20 56 21 48 19 39ZM14 69H49C52 74 52 78 50 82Q32 78 11 82C15 77 16 73 14 69Z"/>
+        <path d="M57 4H79C83 12 83 20 81 26Q68 22 54 26C58 18 58 10 57 4ZM52 29H83C88 40 88 52 85 61Q68 56 48 61C54 50 54 40 52 29ZM48 64H85C89 71 89 78 87 84Q67 79 45 84C50 77 50 70 48 64Z"/>
+        <path d="M91 20H108C111 27 111 33 109 38Q99 35 88 38C92 31 92 25 91 20ZM88 41H111C115 50 115 58 112 66Q100 62 84 66C89 58 89 49 88 41ZM85 69H112C115 74 115 79 113 83Q99 79 82 83C86 78 86 73 85 69Z"/>
+        <path d="M133 72L115 34L117 80Z"/>
+      </g>
+      <path d="M34 10V84M68 0V86M99 14V84M118 82L138 66" stroke="#e9eeec" stroke-width="1.400" opacity=".8"/>
+      <g clip-path="url(#hull-shape)"><rect class="lost" width="140" height="124"/><rect class="limit" y="78" width="140" height="46"/><rect class="sound" y="78" width="140" height="46"/></g>
+    </svg>
+    <p id="canvas-bar" role="meter" aria-label="Sails" aria-valuemin="0" aria-valuemax="100"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M22 3C28 14 34 24 37 32H22ZM18 9C16 18 10 26 4 32H18Z"/></svg><b id="canvas-now"></b><small>%</small></p>
+    <p id="hull-bar" role="meter" aria-label="Hull" aria-valuemin="0" aria-valuemax="100"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 1L9 3L3 9ZM23 1L15 3L21 9ZM1 23L9 21L3 15ZM23 23L15 21L21 15Z"/></svg><b id="hull-now"></b><small id="hull-most"></small></p>
+    <p class="actions">
+      <span id="brace"><kbd></kbd><span class="free"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3L34 8V20C34 29 28 34 20 38C12 34 6 29 6 20V8Z"/><path d="M20 8V33" stroke="#0b1b20" stroke-width="2.500"/></svg></span><span class="spoken">Hold to brace</span></span>
+      <span id="mend"><kbd></kbd><span class="free"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 9L16 3L29 10L27 17L20 14L18 18L32 34L27 38L13 22L10 24L4 18Z"/></svg><b id="repair"></b></span><span class="spoken">Repair</span></span>
+    </p>
+  </section>
+  <section id="battery" aria-label="Guns">
+    <div id="rack-left"></div>
+    <div id="rack-chosen"></div>
+    <div id="rack-right"></div>
+  </section>
+  <section id="helm" aria-label="Sailing instruments">
+    <div class="disc"></div>
+    <div class="fan"></div>
+    <svg viewBox="0 0 330 270" aria-hidden="true">
+      <defs>
+        <radialGradient id="course-worth" gradientUnits="userSpaceOnUse" cx="0" cy="-40" r="100"><stop offset=".3" stop-color="#ff9a2e"/><stop offset=".56" stop-color="#6fd3c0"/><stop offset=".9" stop-color="#3d8bff"/></radialGradient>
+        <clipPath id="below-pulley"><rect x="-14" width="28" height="150"/></clipPath>
+        <filter id="dial-shade" x="-40%" y="-20%" width="180%" height="150%"><feDropShadow dx="0" dy="1.500" stdDeviation="1.400" flood-color="#061218" flood-opacity=".85"/></filter>
+      </defs>
+      <g transform="translate(100 110)">
+        <g class="compass"><text y="-81">N</text><text y="-81" transform="rotate(90)">E</text><text y="-81" transform="rotate(180)">S</text><text y="-81" transform="rotate(270)">W</text></g>
+        <path d="M0-20C-5-40-20-57-42-54C-66-50-70-20-65 6C-59 38-34 57 0 59C34 57 59 38 65 6C70-20 66-50 42-54C20-57 5-40 0-20Z" stroke="url(#course-worth)" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M-1.300-97H1.300L1.800-46H7L0-29L-7-46H-1.800Z" class="arrow"/>
+        <path d="M0-24C8-14 9 8 6 23H-6C-9 8-8-14 0-24Z" fill="#0b1519" stroke="#f6f2e8" stroke-width="1.800"/>
+        <g transform="translate(0 -5)"><path d="M-21 5Q0-17 21 5Q0-2-21 5Z" class="yard"/></g>
+        <g transform="translate(0 11)"><path d="M-16 4Q0-13 16 4Q0-1-16 4Z" class="yard"/></g>
+      </g>
+      <g filter="url(#dial-shade)">
+        <path d="M156.100 225A128 128 0 0 0 221.700 149.600" stroke="#0b1519" stroke-opacity=".82" stroke-width="15"/><path d="M156.100 225A128 128 0 0 0 221.700 149.600" stroke="#f6f2e8" stroke-opacity=".32" stroke-width="11"/>
+        <path d="M156.100 225A128 128 0 0 0 221.700 149.600" pathLength="100" stroke-width="11" class="pace"/><path d="M152.300 217.300L159.900 232.700" stroke="#f6f2e8" stroke-width="3.500"/>
+        <g class="led"><path d="M221.700 149.600C232 118 232 78 232 30A8 8 0 0 1 248 30" class="rope"/><path d="M220.500 149.200C230.800 118 230.800 78 230.800 30A9.200 9.200 0 0 1 249.200 30" class="strand"/><path d="M222.900 150C233.200 118 233.200 78 233.200 30A6.800 6.800 0 0 1 246.800 30" class="strand inner"/></g>
+        <path d="M216.900 148L226.500 151.200" stroke="#f6f2e8" stroke-width="5"/>
+      </g>
+      <g transform="translate(248 30)"><g id="fall" class="fall" clip-path="url(#below-pulley)"><g filter="url(#dial-shade)"><g class="tail">
+        <path d="M0-110V0" class="rope"/><path d="M-1.200-110V0" class="strand"/><path d="M1.200-110V0" class="strand inner"/>
+        <path d="M-3.600-3H3.600M-3.600 0H3.600M-3.600 3H3.600" stroke="#c79a58" stroke-width="2.400"/><path d="M-2 4L-4.500 14M-.7 4L-1.300 16M.7 4L1.500 15M2 4L4.700 13" stroke="#ece4cf" stroke-width="1.700" stroke-linecap="round"/>
+      </g></g></g></g>
+      <g filter="url(#dial-shade)">
+        <path d="M240 6V12" stroke="#f6f2e8" stroke-width="3"/><circle cx="240" cy="4" r="3.500" stroke="#f6f2e8" stroke-width="2.400"/>
+        <path d="M240 11C249 11 252 21 249 33L240 44L231 33C228 21 231 11 240 11Z" fill="#f6f2e8"/><circle cx="240" cy="28" r="6" fill="#0b1519"/><circle cx="240" cy="28" r="2" fill="#f6f2e8"/>
+      </g>
+      <g transform="translate(80 -34)" class="against"><path d="M20 3L39 36H1Z" fill="#ff5a4a"/><path d="M20 14V25M20 28V33" stroke="#14282f" stroke-width="4"/></g>
+      <g filter="url(#dial-shade)" stroke="#f6f2e8" stroke-linecap="round">
+        <g transform="translate(185 -100)" class="anchor"><circle cx="36" cy="9" r="6.500" stroke-width="4"/><path d="M22 23H50" stroke-width="5"/><path d="M36 16V68" stroke-width="6"/><path d="M3 40L18 49L12 52C17 60 25 65 36 66C47 65 55 60 60 52L54 49L69 40L68 58C60 70 48 76 36 79C24 76 12 70 4 58Z" fill="#f6f2e8" stroke="none"/><path d="M4 91H68" stroke-width="3"/></g>
+        <g transform="translate(222 188)" class="grounded"><g transform="rotate(-38 24 24) scale(.58)"><circle cx="36" cy="9" r="6.500" stroke-width="4"/><path d="M22 23H50" stroke-width="5"/><path d="M36 16V68" stroke-width="6"/><path d="M3 40L18 49L12 52C17 60 25 65 36 66C47 65 55 60 60 52L54 49L69 40L68 58C60 70 48 76 36 79C24 76 12 70 4 58Z" fill="#f6f2e8" stroke="none"/></g><path d="M8 7A3.500 3.500 0 1 0 1 7A3.500 3.500 0 1 0 8 7M-2 3A3 3 0 1 0-8 3A3 3 0 1 0-2 3M-11-2A3 3 0 1 0-17-2A3 3 0 1 0-11-2" stroke-width="2"/></g>
+      </g>
+    </svg>
+    <p id="sail" role="meter" aria-label="Sails set" aria-valuemin="0" aria-valuemax="3" class="spoken"></p>
+    <p class="speed"><b id="speed">0</b><i id="speed-part">.0</i><small>kts</small></p>
+    <kbd id="anchor-key"></kbd>
+    <p class="trim"><kbd id="trim-up"></kbd><kbd id="trim-down"></kbd><span>Trim</span></p>
+  </section>
+  <section id="stores" aria-label="Standing">
+    <section id="posing" aria-label="False colours" hidden>
+      <b id="posing-nation"></b>
+      <svg viewBox="0 0 96 92" aria-hidden="true"><path d="M6 44C28 40 46 24 88 4C76 30 62 44 44 52L30 50Z"/><path d="M8 62C22 52 34 72 48 62S76 72 90 60V68C76 80 62 62 48 71S22 62 8 72Z"/></svg>
+      <span id="posing-flag" aria-hidden="true"></span>
+      <strong>Dangerous here</strong>
+    </section>
+    <p id="signs"><span id="wanted" class="icon wanted" hidden></span></p>
+    <div id="suspicion" class="gauge" hidden><span>Suspicion</span><div id="suspicion-bar" class="bar" role="meter" aria-label="Suspicion" aria-valuemin="0" aria-valuemax="100"><i id="suspicion-now"></i></div></div>
+  </section>
+  <div id="black" aria-hidden="true"></div>
+  <div id="remains" aria-hidden="true"></div>
+  <div id="gains" role="log" aria-label="Come aboard"></div>
+  <section id="hold" role="status" hidden>
+    <span class="disc"><svg viewBox="0 0 78 78" aria-hidden="true"><circle cx="39" cy="39" r="35" class="rest"/><circle cx="39" cy="39" r="35" pathLength="1" class="filled"/></svg><kbd></kbd></span>
+    <span class="word"></span>
+    <span class="cost"><span class="risk"></span><small></small></span>
+  </section>
+  <p id="warning" role="status"></p>
+  <section id="person" role="status" hidden>
+    <kbd></kbd>
+    <p class="title"><i class="wash"></i><i class="paint"></i><b></b></p>
+    <p class="calling"><i class="wash"></i><i class="paint"></i><em></em></p>
+  </section>
+  <p id="prompt" role="status"></p>
+  <dialog id="screens" aria-labelledby="screen-title"></dialog>
+  <dialog id="trade" aria-labelledby="trade-title"></dialog>
+  <p id="keys"></p>
+  <section id="task" aria-label="Task" hidden>
+    <p id="task-line"></p>
+    <p class="task-name"><i></i><span id="task-title"></span></p>
+    <div id="task-progress" role="meter" aria-label="Done" aria-valuemin="0" aria-valuemax="100"><i></i><b id="task-percent"></b></div>
+    <p id="task-locate"><kbd id="task-key"></kbd><span>Locate</span></p>
+    <p id="task-text"></p>
+  </section>
+  <div id="goal" aria-hidden="true" hidden>
+    <svg viewBox="0 0 90 110"><path d="M45 8L77 40L45 72L13 40Z" fill="#0b1215" fill-opacity=".55" stroke="#ffb02e" stroke-width="7"/><path d="M45 30L55 40L45 50L35 40Z" fill="#ffb02e"/><path d="M45 80V106" stroke="#ffb02e" stroke-width="4"/></svg>
+    <b id="goal-away"></b>
+  </div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="coin-rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9a6"/><stop offset=".5" stop-color="#d99a2b"/><stop offset="1" stop-color="#8a5512"/></linearGradient>
+    <linearGradient id="coin-face" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3c75c"/><stop offset="1" stop-color="#c98a24"/></linearGradient>
+  </defs>
+  <circle cx="24" cy="24" r="22" fill="url(#coin-rim)" stroke="#4a2c08" stroke-width="2"/>
+  <circle cx="24" cy="24" r="16.5" fill="url(#coin-face)" stroke="#7a4a10" stroke-width="1.5"/>
+  <g transform="translate(12.2 12.6) scale(.245)" fill="#5a3408">
+    <path d="M6 44C28 40 46 24 88 4C76 30 62 44 44 52L30 50Z"/>
+    <path d="M8 62C22 52 34 72 48 62S76 72 90 60V72C76 84 62 66 48 75S22 66 8 76Z"/>
+  </g>
+</svg>
