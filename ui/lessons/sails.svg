@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 165" fill="none">
+  <defs>
+    <linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="0" y1="-90" x2="0" y2="90"><stop offset=".2" stop-color="#17383d"/><stop offset=".62" stop-color="#1d5a72"/><stop offset="1" stop-color="#3d8bff"/></linearGradient>
+    <linearGradient id="fan" gradientUnits="userSpaceOnUse" x1="-62" y1="0" x2="62" y2="0"><stop offset="0" stop-color="#ffd54a" stop-opacity="0"/><stop offset=".25" stop-color="#ffd54a"/><stop offset=".5" stop-color="#ff6a2a"/><stop offset=".75" stop-color="#ffd54a"/><stop offset="1" stop-color="#ffd54a" stop-opacity="0"/></linearGradient>
+    <radialGradient id="worth" gradientUnits="userSpaceOnUse" cx="0" cy="-40" r="100"><stop offset=".3" stop-color="#ff9a2e"/><stop offset=".56" stop-color="#6fd3c0"/><stop offset=".9" stop-color="#3d8bff"/></radialGradient>
+  </defs>
+  <rect width="380" height="165" fill="#1c2225"/>
+  <g transform="translate(78 9.400) scale(.66)">
+    <g transform="translate(100 110)">
+      <circle r="90" fill="url(#ring)"/><path d="M0-20L-62-65A90 90 0 0 1 62-65Z" fill="url(#fan)"/><circle r="90" stroke="#f6f2e8" stroke-opacity=".3" stroke-width="2"/>
+      <path d="M0-20C-5-40-20-57-42-54C-66-50-70-20-65 6C-59 38-34 57 0 59C34 57 59 38 65 6C70-20 66-50 42-54C20-57 5-40 0-20Z" fill="#0b1519" stroke="url(#worth)" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M-1.800-99H1.800L2.200-50H8L0-31L-8-50H-2.200Z" fill="#f6f2e8"/>
+      <path d="M0-24C8-14 9 8 6 23H-6C-9 8-8-14 0-24Z" fill="#0b1519" stroke="#f6f2e8" stroke-width="2.200"/>
+      <path d="M-21 0Q0-22 21 0Q0-7-21 0ZM-16 15Q0-2 16 15Q0 10-16 15Z" fill="#f6f2e8"/>
+    </g>
+    <path d="M156.100 225A128 128 0 0 0 221.700 149.600" stroke="#f6f2e8" stroke-opacity=".32" stroke-width="13"/><path d="M156.100 225A128 128 0 0 0 221.700 149.600" pathLength="100" stroke="#3d8bff" stroke-width="13" stroke-dasharray="66 100"/>
+    <path d="M221.700 149.600C232 118 232 78 232 30A8 8 0 0 1 248 30V96" stroke="#c79a58" stroke-width="4"/>
+    <path d="M240 11C249 11 252 21 249 33L240 44L231 33C228 21 231 11 240 11Z" fill="#f6f2e8"/><circle cx="240" cy="28" r="6" fill="#0b1519"/>
+  </g>
+</svg>
