@@ -466,9 +466,9 @@
 		{
 			"name":"hand_left",
 			"translation":[
-				-0.009634962804534937,
+				-0.0014447590948849438,
 				0.0,
-				0.006166884362176948
+				-0.015475423334146518
 			],
 			"rotation":[
 				0,
@@ -485,9 +485,9 @@
 		{
 			"name":"hand_right",
 			"translation":[
-				-0.0034802195744813086,
+				0.001573242489662137,
 				0.0,
-				0.004118993670653735
+				0.0007877204539125006
 			],
 			"rotation":[
 				0,
@@ -557,24 +557,24 @@
 			"extras":{
 				"dyes":{
 					"upper":[
-						0.1593,
-						0.2493,
+						0.1596,
+						0.2495,
 						0.3241
 					],
 					"lower":[
-						0.291,
-						0.0462,
-						0.0603
+						0.2999,
+						0.0465,
+						0.0614
 					],
 					"hair":[
-						0.339,
-						0.0963,
-						0.1225
+						0.3753,
+						0.1201,
+						0.136
 					],
 					"skin":[
-						0.4287,
-						0.238,
-						0.1948
+						0.3689,
+						0.2134,
+						0.1718
 					]
 				}
 			}
@@ -630,11 +630,11 @@
 			"extras":{
 				"near":[
 					0,
-					15405
+					15390
 				],
 				"far":[
-					15405,
-					9597
+					15390,
+					9600
 				]
 			}
 		}
@@ -643,47 +643,47 @@
 		{
 			"bufferView":0,
 			"componentType":5126,
-			"count":9121,
+			"count":9151,
 			"type":"VEC3",
 			"min":[
-				-0.6371307969093323,
-				0.003016972914338112,
-				-0.44242554903030396
+				-0.6280632019042969,
+				0.0030169624369591475,
+				-0.4329559803009033
 			],
 			"max":[
-				0.5799856185913086,
+				0.5793012976646423,
 				1.8047127723693848,
-				0.4011630713939667
+				0.4009675085544586
 			]
 		},
 		{
 			"bufferView":1,
 			"componentType":5126,
-			"count":9121,
+			"count":9151,
 			"type":"VEC3"
 		},
 		{
 			"bufferView":2,
 			"componentType":5126,
-			"count":9121,
+			"count":9151,
 			"type":"VEC2"
 		},
 		{
 			"bufferView":3,
 			"componentType":5121,
-			"count":9121,
+			"count":9151,
 			"type":"VEC4"
 		},
 		{
 			"bufferView":4,
 			"componentType":5126,
-			"count":9121,
+			"count":9151,
 			"type":"VEC4"
 		},
 		{
 			"bufferView":5,
 			"componentType":5123,
-			"count":25002,
+			"count":24990,
 			"type":"SCALAR"
 		},
 		{
@@ -697,48 +697,48 @@
 		{
 			"buffer":0,
 			"byteOffset":0,
-			"byteLength":109452,
+			"byteLength":109812,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":109452,
-			"byteLength":109452,
+			"byteOffset":109812,
+			"byteLength":109812,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":218904,
-			"byteLength":72968,
+			"byteOffset":219624,
+			"byteLength":73208,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":291872,
-			"byteLength":36484,
+			"byteOffset":292832,
+			"byteLength":36604,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":328356,
-			"byteLength":145936,
+			"byteOffset":329436,
+			"byteLength":146416,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":474292,
-			"byteLength":50004,
+			"byteOffset":475852,
+			"byteLength":49980,
 			"target":34963
 		},
 		{
 			"buffer":0,
-			"byteOffset":524296,
+			"byteOffset":525832,
 			"byteLength":1408
 		}
 	],
 	"buffers":[
 		{
-			"byteLength":525704,
+			"byteLength":527240,
 			"uri":"officer.bin"
 		}
 	]

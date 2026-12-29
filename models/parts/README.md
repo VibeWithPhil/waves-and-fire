@@ -21,9 +21,9 @@ Metres, y up.
 - **Weapons from the gunsmith:** a number behind the name of a weapon is the step he has brought it to, so `longGun3` is `longGun` in step 3. Every step has the size, origin, nodes, mouth and wheel places of the first one. The script of the weapon builds all of its steps. A step without a model shows the one below it.
 - **Bow chaser:** `chasers` holds one gun, and a ship has two of them. It has the nodes of the other guns. The barrel lies level at 1.05 above the deck, so that it fires over the rail, and its mouth is 1.49 ahead of the origin.
 - **Mortar and rocket rack:** the origin lies on the deck in the middle of the frame, the muzzle points along +x.
-  - `barrel` is the barrel of the mortar, or the crate of the rack. Its origin is on the trunnions, 0.86 above the deck. It is saved at the angle at which the game fires: `rotation.z` is 0.98 for the mortar and 0.80 for the rack, and 0 is level. Set it anywhere from 0.61 to 1.22 (35 to 70 degrees) and it stays clear of the cheeks and the base.
+  - `barrel` is the barrel of the mortar, or the crate of the rack. Its origin is on the trunnions, 0.86 above the deck. It is saved at the angle at which the game fires: `rotation.z` is 0.98 for the mortar and 0.80 for the rack, and 0 is level. Set it anywhere from 0.61 to 1.22 (35 to 70 degrees) and it stays clear of the cheeks and the base. The rack in steps 2 and 3 has longer sticks, which clear the base only up to 0.85.
   - `carriage` holds the base of planks and both cheeks.
-  - `bed` is the raised frame of timber on the deck. Hide it where the piece stands somewhere else.
+  - `bed` is the raised frame of timber on the deck. Hide it where the piece stands somewhere else. The bench does, so in steps 2 and 3 the bed of the first file is as light as the one for the ships.
   - `rocket` is a child of `barrel` and holds `rocket_1` to `rocket_12`, port to starboard and the top row first. Hide a rocket when it leaves, and its hole in the crate is empty.
 - **Wheels:** the origin lies in the middle of the hub, 1.15 above the deck. The axle runs along z, the captain stands on the side of -z and the stand is on the side of +z.
   - `wheel` turns about z. At rest its marked spoke points straight up.
@@ -53,9 +53,13 @@ One material for each file, except `lampbearer`, whose glass has a second one th
 | `chainGun` | 2.34 x 0.66 x 1.15 | 62,804 | 4,050 |
 | `chainGun2` | 2.35 x 0.66 x 1.15 | 72,188 | 4,994 |
 | `chainGun3` | 2.35 x 0.66 x 1.15 | 74,716 | 4,504 |
-| `mortar` | 2.01 x 1.76 x 1.42 | 54,728 | 5,126 |
-| `rocketRack` | 2.01 x 1.57 x 1.42 | 61,456 | 7,744 |
-| `rocket` | 1.40 x 0.09 x 0.09 | | 344 |
+| `mortar` | 2.01 x 1.76 x 1.42 | 84,380 | 6,522 |
+| `mortar2` | 2.01 x 1.76 x 1.42 | 93,110 | 7,670 |
+| `mortar3` | 2.01 x 1.76 x 1.42 | 96,674 | 7,478 |
+| `rocketRack` | 2.01 x 1.57 x 1.42 | 89,724 | 9,327 |
+| `rocketRack2` | 2.01 x 1.64 x 1.42 | 82,180 | 9,383 |
+| `rocketRack3` | 2.01 x 1.64 x 1.42 | 84,700 | 9,311 |
+| `rocket` | 1.40 x 0.09 x 0.09 | | 356 |
 | `oak` | 1.25 x 2.05 x 1.80 | 86,365 | 7,368 |
 | `brass` | 1.25 x 2.05 x 1.72 | 75,465 | 6,876 |
 | `antler` | 1.30 x 2.08 x 1.82 | 91,329 | 7,548 |

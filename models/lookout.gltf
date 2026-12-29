@@ -466,9 +466,9 @@
 		{
 			"name":"hand_left",
 			"translation":[
-				0.016939277412455003,
+				0.01694255090910044,
 				0.0,
-				0.0007774823582641027
+				0.0007763341160120007
 			],
 			"rotation":[
 				0,
@@ -485,9 +485,9 @@
 		{
 			"name":"hand_right",
 			"translation":[
-				-0.011455598986482424,
+				-0.008362540919588695,
 				0.0,
-				-0.017131156280926135
+				-0.010325008539425057
 			],
 			"rotation":[
 				0,
@@ -606,10 +606,10 @@
 			"extras":{
 				"near":[
 					0,
-					17721
+					17733
 				],
 				"far":[
-					17721,
+					17733,
 					9600
 				]
 			}
@@ -619,12 +619,12 @@
 		{
 			"bufferView":0,
 			"componentType":5126,
-			"count":10310,
+			"count":10377,
 			"type":"VEC3",
 			"min":[
-				-0.5486225485801697,
-				0.010166334919631481,
-				-0.39105749130249023
+				-0.548600435256958,
+				0.010166330263018608,
+				-0.3910575211048126
 			],
 			"max":[
 				0.5375114679336548,
@@ -635,31 +635,31 @@
 		{
 			"bufferView":1,
 			"componentType":5126,
-			"count":10310,
+			"count":10377,
 			"type":"VEC3"
 		},
 		{
 			"bufferView":2,
 			"componentType":5126,
-			"count":10310,
+			"count":10377,
 			"type":"VEC2"
 		},
 		{
 			"bufferView":3,
 			"componentType":5121,
-			"count":10310,
+			"count":10377,
 			"type":"VEC4"
 		},
 		{
 			"bufferView":4,
 			"componentType":5126,
-			"count":10310,
+			"count":10377,
 			"type":"VEC4"
 		},
 		{
 			"bufferView":5,
 			"componentType":5123,
-			"count":27321,
+			"count":27333,
 			"type":"SCALAR"
 		},
 		{
@@ -673,48 +673,48 @@
 		{
 			"buffer":0,
 			"byteOffset":0,
-			"byteLength":123720,
+			"byteLength":124524,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":123720,
-			"byteLength":123720,
+			"byteOffset":124524,
+			"byteLength":124524,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":247440,
-			"byteLength":82480,
+			"byteOffset":249048,
+			"byteLength":83016,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":329920,
-			"byteLength":41240,
+			"byteOffset":332064,
+			"byteLength":41508,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":371160,
-			"byteLength":164960,
+			"byteOffset":373572,
+			"byteLength":166032,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":536120,
-			"byteLength":54642,
+			"byteOffset":539604,
+			"byteLength":54666,
 			"target":34963
 		},
 		{
 			"buffer":0,
-			"byteOffset":590764,
+			"byteOffset":594272,
 			"byteLength":1408
 		}
 	],
 	"buffers":[
 		{
-			"byteLength":592172,
+			"byteLength":595680,
 			"uri":"lookout.bin"
 		}
 	]

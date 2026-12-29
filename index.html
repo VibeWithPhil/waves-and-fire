@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Waves and Fire</title>
   <link rel="icon" href="/waves-and-fire/assets/mark-BiLPx0AR.svg">
-  <script type="module" crossorigin src="/waves-and-fire/assets/index-DOEBSVcu.js"></script>
-  <link rel="stylesheet" crossorigin href="/waves-and-fire/assets/index-Dx5q10wE.css">
+  <script type="module" crossorigin src="/waves-and-fire/assets/index-CIzfkpuF.js"></script>
+  <link rel="stylesheet" crossorigin href="/waves-and-fire/assets/index-B1tocm6f.css">
 </head>
 <body>
   <main id="game"></main>
@@ -47,6 +47,7 @@
     </svg>
     <p id="canvas-bar" role="meter" aria-label="Sails" aria-valuemin="0" aria-valuemax="100"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M22 3C28 14 34 24 37 32H22ZM18 9C16 18 10 26 4 32H18Z"/></svg><b id="canvas-now"></b><small>%</small></p>
     <p id="hull-bar" role="meter" aria-label="Hull" aria-valuemin="0" aria-valuemax="100"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 1L9 3L3 9ZM23 1L15 3L21 9ZM1 23L9 21L3 15ZM23 23L15 21L21 15Z"/></svg><b id="hull-now"></b><small id="hull-most"></small></p>
+    <p id="crew-bar" role="meter" aria-label="Morale of the crew" aria-valuemin="0" aria-valuemax="100"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 1H6.500V23H4ZM7.500 2H22L18.500 8L22 14H7.500Z"/></svg><i></i><b id="crew-now"></b></p>
     <p class="actions">
       <span id="brace"><kbd></kbd><span class="free"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3L34 8V20C34 29 28 34 20 38C12 34 6 29 6 20V8Z"/><path d="M20 8V33" stroke="#0b1b20" stroke-width="2.500"/></svg></span><span class="spoken">Hold to brace</span></span>
       <span id="mend"><kbd></kbd><span class="free"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 9L16 3L29 10L27 17L20 14L18 18L32 34L27 38L13 22L10 24L4 18Z"/></svg><svg class="held" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" pathLength="1"/></svg><b id="repair"></b></span><span class="spoken">Hold to repair</span></span>
@@ -87,7 +88,7 @@
       </g>
       <g transform="translate(80 -34)" class="against"><path d="M20 3L39 36H1Z" fill="#ff5a4a"/><path d="M20 14V25M20 28V33" stroke="#14282f" stroke-width="4"/></g>
       <g filter="url(#dial-shade)" stroke="#f6f2e8" stroke-linecap="round">
-        <g transform="translate(185 -100)" class="anchor"><circle cx="36" cy="9" r="6.500" stroke-width="4"/><path d="M22 23H50" stroke-width="5"/><path d="M36 16V68" stroke-width="6"/><path d="M3 40L18 49L12 52C17 60 25 65 36 66C47 65 55 60 60 52L54 49L69 40L68 58C60 70 48 76 36 79C24 76 12 70 4 58Z" fill="#f6f2e8" stroke="none"/><path d="M4 91H68" stroke-width="3"/></g>
+        <g transform="translate(221 -57)" class="anchor"><g class="work"><circle r="61.500" class="rest"/><circle r="61.500" pathLength="1" transform="rotate(-90)" class="filled"/></g><g transform="translate(-26 -34) scale(.72)"><g class="iron"><circle cx="36" cy="9" r="6.500" stroke-width="4"/><path d="M22 23H50" stroke-width="5"/><path d="M36 16V68" stroke-width="6"/><path d="M3 40L18 49L12 52C17 60 25 65 36 66C47 65 55 60 60 52L54 49L69 40L68 58C60 70 48 76 36 79C24 76 12 70 4 58Z" fill="#f6f2e8" stroke="none"/></g><path d="M4 91H68" stroke-width="3"/></g></g>
         <g transform="translate(222 188)" class="grounded"><g transform="rotate(-38 24 24) scale(.58)"><circle cx="36" cy="9" r="6.500" stroke-width="4"/><path d="M22 23H50" stroke-width="5"/><path d="M36 16V68" stroke-width="6"/><path d="M3 40L18 49L12 52C17 60 25 65 36 66C47 65 55 60 60 52L54 49L69 40L68 58C60 70 48 76 36 79C24 76 12 70 4 58Z" fill="#f6f2e8" stroke="none"/></g><path d="M8 7A3.500 3.500 0 1 0 1 7A3.500 3.500 0 1 0 8 7M-2 3A3 3 0 1 0-8 3A3 3 0 1 0-2 3M-11-2A3 3 0 1 0-17-2A3 3 0 1 0-11-2" stroke-width="2"/></g>
       </g>
     </svg>
@@ -130,6 +131,11 @@
     <p class="title"><i class="wash"></i><i class="paint"></i><b></b></p>
     <p class="calling"><i class="wash"></i><i class="paint"></i><em></em></p>
     <div class="cost" hidden><span class="risk"></span><small></small></div>
+  </section>
+  <section id="speech" role="status" hidden>
+    <p class="who"><b></b><em></em></p>
+    <p class="said"></p>
+    <p class="on"><kbd></kbd><span class="way"></span><span class="lines" aria-hidden="true"></span></p>
   </section>
   <dialog id="screens" aria-labelledby="screen-title"></dialog>
   <p id="keys"></p>

@@ -466,9 +466,9 @@
 		{
 			"name":"hand_left",
 			"translation":[
-				0.002479572492251073,
+				0.0024515856652655332,
 				0.0,
-				-0.005838144481075299
+				-0.005877160977129582
 			],
 			"rotation":[
 				0,
@@ -485,9 +485,9 @@
 		{
 			"name":"hand_right",
 			"translation":[
-				-0.005957085314547149,
+				-0.005947290149114984,
 				0.0,
-				-0.0024900925500797757
+				-0.0024813578647105957
 			],
 			"rotation":[
 				0,
@@ -606,11 +606,11 @@
 			"extras":{
 				"near":[
 					0,
-					15447
+					15432
 				],
 				"far":[
-					15447,
-					9600
+					15432,
+					9597
 				]
 			}
 		}
@@ -619,47 +619,47 @@
 		{
 			"bufferView":0,
 			"componentType":5126,
-			"count":7918,
+			"count":8210,
 			"type":"VEC3",
 			"min":[
 				-0.6288371682167053,
-				-0.00316324713639915,
+				-0.003163131419569254,
 				-0.4198637008666992
 			],
 			"max":[
-				0.5759211182594299,
+				0.5759207606315613,
 				1.7490304708480835,
-				0.3742906153202057
+				0.37490370869636536
 			]
 		},
 		{
 			"bufferView":1,
 			"componentType":5126,
-			"count":7918,
+			"count":8210,
 			"type":"VEC3"
 		},
 		{
 			"bufferView":2,
 			"componentType":5126,
-			"count":7918,
+			"count":8210,
 			"type":"VEC2"
 		},
 		{
 			"bufferView":3,
 			"componentType":5121,
-			"count":7918,
+			"count":8210,
 			"type":"VEC4"
 		},
 		{
 			"bufferView":4,
 			"componentType":5126,
-			"count":7918,
+			"count":8210,
 			"type":"VEC4"
 		},
 		{
 			"bufferView":5,
 			"componentType":5123,
-			"count":25047,
+			"count":25029,
 			"type":"SCALAR"
 		},
 		{
@@ -673,48 +673,48 @@
 		{
 			"buffer":0,
 			"byteOffset":0,
-			"byteLength":95016,
+			"byteLength":98520,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":95016,
-			"byteLength":95016,
+			"byteOffset":98520,
+			"byteLength":98520,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":190032,
-			"byteLength":63344,
+			"byteOffset":197040,
+			"byteLength":65680,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":253376,
-			"byteLength":31672,
+			"byteOffset":262720,
+			"byteLength":32840,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":285048,
-			"byteLength":126688,
+			"byteOffset":295560,
+			"byteLength":131360,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":411736,
-			"byteLength":50094,
+			"byteOffset":426920,
+			"byteLength":50058,
 			"target":34963
 		},
 		{
 			"buffer":0,
-			"byteOffset":461832,
+			"byteOffset":476980,
 			"byteLength":1408
 		}
 	],
 	"buffers":[
 		{
-			"byteLength":463240,
+			"byteLength":478388,
 			"uri":"mate.bin"
 		}
 	]

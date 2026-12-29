@@ -466,9 +466,9 @@
 		{
 			"name":"hand_left",
 			"translation":[
-				0.002113128809556145,
+				0.0021144424308254415,
 				0.0,
-				-0.013730572040735257
+				-0.013730872771770767
 			],
 			"rotation":[
 				0,
@@ -485,9 +485,9 @@
 		{
 			"name":"hand_right",
 			"translation":[
-				-0.0008409372353080085,
+				-0.0008409375840793382,
 				0.0,
-				-0.007201600108008063
+				-0.00720160050433912
 			],
 			"rotation":[
 				0,
@@ -557,24 +557,24 @@
 			"extras":{
 				"dyes":{
 					"upper":[
-						0.0293,
-						0.0594,
-						0.1346
+						0.0295,
+						0.0592,
+						0.1342
 					],
 					"lower":[
-						0.1824,
-						0.0288,
+						0.1808,
+						0.0302,
 						0.0207
 					],
 					"hair":[
-						0.2579,
-						0.0445,
-						0.0364
+						0.2495,
+						0.044,
+						0.0353
 					],
 					"skin":[
-						0.4714,
-						0.244,
-						0.1786
+						0.4064,
+						0.1863,
+						0.1338
 					]
 				}
 			}
@@ -630,11 +630,11 @@
 			"extras":{
 				"near":[
 					0,
-					15987
+					15927
 				],
 				"far":[
-					15987,
-					9597
+					15927,
+					9600
 				]
 			}
 		}
@@ -643,47 +643,47 @@
 		{
 			"bufferView":0,
 			"componentType":5126,
-			"count":9242,
+			"count":9418,
 			"type":"VEC3",
 			"min":[
 				-0.5489098429679871,
-				0.00010163919068872929,
+				0.00010163980186916888,
 				-0.3954414129257202
 			],
 			"max":[
 				0.5471456050872803,
 				1.7937449216842651,
-				0.3839738965034485
+				0.38523542881011963
 			]
 		},
 		{
 			"bufferView":1,
 			"componentType":5126,
-			"count":9242,
+			"count":9418,
 			"type":"VEC3"
 		},
 		{
 			"bufferView":2,
 			"componentType":5126,
-			"count":9242,
+			"count":9418,
 			"type":"VEC2"
 		},
 		{
 			"bufferView":3,
 			"componentType":5121,
-			"count":9242,
+			"count":9418,
 			"type":"VEC4"
 		},
 		{
 			"bufferView":4,
 			"componentType":5126,
-			"count":9242,
+			"count":9418,
 			"type":"VEC4"
 		},
 		{
 			"bufferView":5,
 			"componentType":5123,
-			"count":25584,
+			"count":25527,
 			"type":"SCALAR"
 		},
 		{
@@ -697,48 +697,48 @@
 		{
 			"buffer":0,
 			"byteOffset":0,
-			"byteLength":110904,
+			"byteLength":113016,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":110904,
-			"byteLength":110904,
+			"byteOffset":113016,
+			"byteLength":113016,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":221808,
-			"byteLength":73936,
+			"byteOffset":226032,
+			"byteLength":75344,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":295744,
-			"byteLength":36968,
+			"byteOffset":301376,
+			"byteLength":37672,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":332712,
-			"byteLength":147872,
+			"byteOffset":339048,
+			"byteLength":150688,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":480584,
-			"byteLength":51168,
+			"byteOffset":489736,
+			"byteLength":51054,
 			"target":34963
 		},
 		{
 			"buffer":0,
-			"byteOffset":531752,
+			"byteOffset":540792,
 			"byteLength":1408
 		}
 	],
 	"buffers":[
 		{
-			"byteLength":533160,
+			"byteLength":542200,
 			"uri":"soldier.bin"
 		}
 	]

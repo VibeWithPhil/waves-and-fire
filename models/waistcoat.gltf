@@ -485,9 +485,9 @@
 		{
 			"name":"hand_right",
 			"translation":[
-				-0.002019695002598932,
+				-0.002019673686961135,
 				0.0,
-				5.2712091004829506e-05
+				5.2736313320507896e-05
 			],
 			"rotation":[
 				0,
@@ -557,19 +557,19 @@
 			"extras":{
 				"dyes":{
 					"upper":[
-						0.464,
-						0.2373,
-						0.0965
+						0.4615,
+						0.2343,
+						0.0968
 					],
 					"lower":[
-						0.0251,
-						0.0313,
-						0.0567
+						0.0245,
+						0.0304,
+						0.0546
 					],
 					"skin":[
-						0.1435,
-						0.0752,
-						0.0445
+						0.1395,
+						0.0743,
+						0.0432
 					]
 				}
 			}
@@ -625,11 +625,11 @@
 			"extras":{
 				"near":[
 					0,
-					15417
+					15438
 				],
 				"far":[
-					15417,
-					9600
+					15438,
+					9597
 				]
 			}
 		}
@@ -638,11 +638,11 @@
 		{
 			"bufferView":0,
 			"componentType":5126,
-			"count":7788,
+			"count":8048,
 			"type":"VEC3",
 			"min":[
 				-0.5903061032295227,
-				-0.0004885632079094648,
+				-0.0004885632661171257,
 				-0.4245430827140808
 			],
 			"max":[
@@ -654,31 +654,31 @@
 		{
 			"bufferView":1,
 			"componentType":5126,
-			"count":7788,
+			"count":8048,
 			"type":"VEC3"
 		},
 		{
 			"bufferView":2,
 			"componentType":5126,
-			"count":7788,
+			"count":8048,
 			"type":"VEC2"
 		},
 		{
 			"bufferView":3,
 			"componentType":5121,
-			"count":7788,
+			"count":8048,
 			"type":"VEC4"
 		},
 		{
 			"bufferView":4,
 			"componentType":5126,
-			"count":7788,
+			"count":8048,
 			"type":"VEC4"
 		},
 		{
 			"bufferView":5,
 			"componentType":5123,
-			"count":25017,
+			"count":25035,
 			"type":"SCALAR"
 		},
 		{
@@ -692,48 +692,48 @@
 		{
 			"buffer":0,
 			"byteOffset":0,
-			"byteLength":93456,
+			"byteLength":96576,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":93456,
-			"byteLength":93456,
+			"byteOffset":96576,
+			"byteLength":96576,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":186912,
-			"byteLength":62304,
+			"byteOffset":193152,
+			"byteLength":64384,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":249216,
-			"byteLength":31152,
+			"byteOffset":257536,
+			"byteLength":32192,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":280368,
-			"byteLength":124608,
+			"byteOffset":289728,
+			"byteLength":128768,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":404976,
-			"byteLength":50034,
+			"byteOffset":418496,
+			"byteLength":50070,
 			"target":34963
 		},
 		{
 			"buffer":0,
-			"byteOffset":455012,
+			"byteOffset":468568,
 			"byteLength":1408
 		}
 	],
 	"buffers":[
 		{
-			"byteLength":456420,
+			"byteLength":469976,
 			"uri":"waistcoat.bin"
 		}
 	]

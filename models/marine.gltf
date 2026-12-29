@@ -466,9 +466,9 @@
 		{
 			"name":"hand_left",
 			"translation":[
-				-0.005805377855346447,
+				-0.005805383723320129,
 				0.0,
-				0.006499661277077012
+				0.006499652149117951
 			],
 			"rotation":[
 				0,
@@ -485,9 +485,9 @@
 		{
 			"name":"hand_right",
 			"translation":[
-				0.0032263422654918313,
+				0.0032268780575758355,
 				0.0,
-				0.0022226703653649266
+				0.0022233483052338686
 			],
 			"rotation":[
 				0,
@@ -557,24 +557,24 @@
 			"extras":{
 				"dyes":{
 					"upper":[
-						0.0348,
-						0.0578,
+						0.0352,
+						0.0569,
 						0.173
 					],
 					"lower":[
-						0.1855,
-						0.0183,
+						0.1861,
+						0.0185,
 						0.0194
 					],
 					"hair":[
-						0.3565,
-						0.0215,
-						0.0328
+						0.3558,
+						0.0216,
+						0.0331
 					],
 					"skin":[
-						0.305,
-						0.1425,
-						0.1046
+						0.2961,
+						0.1384,
+						0.0999
 					]
 				}
 			}
@@ -634,7 +634,7 @@
 				],
 				"far":[
 					15783,
-					9597
+					9600
 				]
 			}
 		}
@@ -643,47 +643,47 @@
 		{
 			"bufferView":0,
 			"componentType":5126,
-			"count":8657,
+			"count":8960,
 			"type":"VEC3",
 			"min":[
 				-0.5711100101470947,
-				-0.0006696308264508843,
+				-0.0007050109561532736,
 				-0.39822307229042053
 			],
 			"max":[
 				0.5461645126342773,
 				1.7845693826675415,
-				0.360006183385849
+				0.3600062429904938
 			]
 		},
 		{
 			"bufferView":1,
 			"componentType":5126,
-			"count":8657,
+			"count":8960,
 			"type":"VEC3"
 		},
 		{
 			"bufferView":2,
 			"componentType":5126,
-			"count":8657,
+			"count":8960,
 			"type":"VEC2"
 		},
 		{
 			"bufferView":3,
 			"componentType":5121,
-			"count":8657,
+			"count":8960,
 			"type":"VEC4"
 		},
 		{
 			"bufferView":4,
 			"componentType":5126,
-			"count":8657,
+			"count":8960,
 			"type":"VEC4"
 		},
 		{
 			"bufferView":5,
 			"componentType":5123,
-			"count":25380,
+			"count":25383,
 			"type":"SCALAR"
 		},
 		{
@@ -697,48 +697,48 @@
 		{
 			"buffer":0,
 			"byteOffset":0,
-			"byteLength":103884,
+			"byteLength":107520,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":103884,
-			"byteLength":103884,
+			"byteOffset":107520,
+			"byteLength":107520,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":207768,
-			"byteLength":69256,
+			"byteOffset":215040,
+			"byteLength":71680,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":277024,
-			"byteLength":34628,
+			"byteOffset":286720,
+			"byteLength":35840,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":311652,
-			"byteLength":138512,
+			"byteOffset":322560,
+			"byteLength":143360,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":450164,
-			"byteLength":50760,
+			"byteOffset":465920,
+			"byteLength":50766,
 			"target":34963
 		},
 		{
 			"buffer":0,
-			"byteOffset":500924,
+			"byteOffset":516688,
 			"byteLength":1408
 		}
 	],
 	"buffers":[
 		{
-			"byteLength":502332,
+			"byteLength":518096,
 			"uri":"marine.bin"
 		}
 	]

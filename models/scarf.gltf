@@ -466,9 +466,9 @@
 		{
 			"name":"hand_left",
 			"translation":[
-				0.0007820835770702841,
+				0.0007824843474138988,
 				0.0,
-				-0.001182751544965328
+				-0.001183009183043366
 			],
 			"rotation":[
 				0,
@@ -557,24 +557,24 @@
 			"extras":{
 				"dyes":{
 					"upper":[
-						0.1924,
-						0.1953,
-						0.1857
+						0.2156,
+						0.2189,
+						0.2082
 					],
 					"lower":[
-						0.0221,
+						0.0225,
 						0.0207,
 						0.0207
 					],
 					"skin":[
-						0.3202,
-						0.1549,
-						0.0869
+						0.2874,
+						0.1384,
+						0.0782
 					],
 					"hair":[
-						0.1259,
-						0.1123,
-						0.0904
+						0.1218,
+						0.109,
+						0.0902
 					]
 				}
 			}
@@ -630,11 +630,11 @@
 			"extras":{
 				"near":[
 					0,
-					16332
+					16278
 				],
 				"far":[
-					16332,
-					9600
+					16278,
+					9597
 				]
 			}
 		}
@@ -643,15 +643,15 @@
 		{
 			"bufferView":0,
 			"componentType":5126,
-			"count":8278,
+			"count":8351,
 			"type":"VEC3",
 			"min":[
 				-0.5879064798355103,
-				0.0010562350507825613,
+				0.001056231209076941,
 				-0.4187586307525635
 			],
 			"max":[
-				0.5676565766334534,
+				0.5676565170288086,
 				1.7535561323165894,
 				0.35800179839134216
 			]
@@ -659,31 +659,31 @@
 		{
 			"bufferView":1,
 			"componentType":5126,
-			"count":8278,
+			"count":8351,
 			"type":"VEC3"
 		},
 		{
 			"bufferView":2,
 			"componentType":5126,
-			"count":8278,
+			"count":8351,
 			"type":"VEC2"
 		},
 		{
 			"bufferView":3,
 			"componentType":5121,
-			"count":8278,
+			"count":8351,
 			"type":"VEC4"
 		},
 		{
 			"bufferView":4,
 			"componentType":5126,
-			"count":8278,
+			"count":8351,
 			"type":"VEC4"
 		},
 		{
 			"bufferView":5,
 			"componentType":5123,
-			"count":25932,
+			"count":25875,
 			"type":"SCALAR"
 		},
 		{
@@ -697,48 +697,48 @@
 		{
 			"buffer":0,
 			"byteOffset":0,
-			"byteLength":99336,
+			"byteLength":100212,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":99336,
-			"byteLength":99336,
+			"byteOffset":100212,
+			"byteLength":100212,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":198672,
-			"byteLength":66224,
+			"byteOffset":200424,
+			"byteLength":66808,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":264896,
-			"byteLength":33112,
+			"byteOffset":267232,
+			"byteLength":33404,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":298008,
-			"byteLength":132448,
+			"byteOffset":300636,
+			"byteLength":133616,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":430456,
-			"byteLength":51864,
+			"byteOffset":434252,
+			"byteLength":51750,
 			"target":34963
 		},
 		{
 			"buffer":0,
-			"byteOffset":482320,
+			"byteOffset":486004,
 			"byteLength":1408
 		}
 	],
 	"buffers":[
 		{
-			"byteLength":483728,
+			"byteLength":487412,
 			"uri":"scarf.bin"
 		}
 	]

@@ -466,9 +466,9 @@
 		{
 			"name":"hand_left",
 			"translation":[
-				-0.01131618024996191,
+				-0.018393850588902895,
 				0.0,
-				0.01878900114083111
+				0.016484647444474337
 			],
 			"rotation":[
 				0,
@@ -485,9 +485,9 @@
 		{
 			"name":"hand_right",
 			"translation":[
-				0.007806139758349838,
+				0.009780989616633203,
 				0.0,
-				0.024533093188136852
+				0.026472706600708457
 			],
 			"rotation":[
 				0,
@@ -606,11 +606,11 @@
 			"extras":{
 				"near":[
 					0,
-					16635
+					16830
 				],
 				"far":[
-					16635,
-					9600
+					16830,
+					9597
 				]
 			}
 		}
@@ -619,47 +619,47 @@
 		{
 			"bufferView":0,
 			"componentType":5126,
-			"count":8854,
+			"count":9212,
 			"type":"VEC3",
 			"min":[
-				-0.5759987831115723,
-				-0.0027947244234383106,
+				-0.5759924054145813,
+				-0.002794726984575391,
 				-0.3976327180862427
 			],
 			"max":[
-				0.5662412643432617,
-				1.7539646625518799,
-				0.40953055024147034
+				0.5662550926208496,
+				1.7539653778076172,
+				0.4095139801502228
 			]
 		},
 		{
 			"bufferView":1,
 			"componentType":5126,
-			"count":8854,
+			"count":9212,
 			"type":"VEC3"
 		},
 		{
 			"bufferView":2,
 			"componentType":5126,
-			"count":8854,
+			"count":9212,
 			"type":"VEC2"
 		},
 		{
 			"bufferView":3,
 			"componentType":5121,
-			"count":8854,
+			"count":9212,
 			"type":"VEC4"
 		},
 		{
 			"bufferView":4,
 			"componentType":5126,
-			"count":8854,
+			"count":9212,
 			"type":"VEC4"
 		},
 		{
 			"bufferView":5,
 			"componentType":5123,
-			"count":26235,
+			"count":26427,
 			"type":"SCALAR"
 		},
 		{
@@ -673,48 +673,48 @@
 		{
 			"buffer":0,
 			"byteOffset":0,
-			"byteLength":106248,
+			"byteLength":110544,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":106248,
-			"byteLength":106248,
+			"byteOffset":110544,
+			"byteLength":110544,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":212496,
-			"byteLength":70832,
+			"byteOffset":221088,
+			"byteLength":73696,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":283328,
-			"byteLength":35416,
+			"byteOffset":294784,
+			"byteLength":36848,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":318744,
-			"byteLength":141664,
+			"byteOffset":331632,
+			"byteLength":147392,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteOffset":460408,
-			"byteLength":52470,
+			"byteOffset":479024,
+			"byteLength":52854,
 			"target":34963
 		},
 		{
 			"buffer":0,
-			"byteOffset":512880,
+			"byteOffset":531880,
 			"byteLength":1408
 		}
 	],
 	"buffers":[
 		{
-			"byteLength":514288,
+			"byteLength":533288,
 			"uri":"storekeeper.bin"
 		}
 	]
