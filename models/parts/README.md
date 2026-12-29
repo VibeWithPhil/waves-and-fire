@@ -18,6 +18,7 @@ Metres, y up.
   - `barrel` has its origin on the trunnions. Turn it about z to raise the muzzle.
   - `carriage` holds everything that stays still, with the chain below the muzzle.
   - `wheels` holds `wheels_1` to `wheels_4`, each with its origin on its axle. Turn each of them about z.
+- **Weapons from the gunsmith:** a number behind the name of a weapon is the step he has brought it to, so `longGun3` is `longGun` in step 3. Every step has the size, origin, nodes, mouth and wheel places of the first one. The script of the weapon builds all of its steps. A step without a model shows the one below it.
 - **Bow chaser:** `chasers` holds one gun, and a ship has two of them. It has the nodes of the other guns. The barrel lies level at 1.05 above the deck, so that it fires over the rail, and its mouth is 1.49 ahead of the origin.
 - **Mortar and rocket rack:** the origin lies on the deck in the middle of the frame, the muzzle points along +x.
   - `barrel` is the barrel of the mortar, or the crate of the rack. Its origin is on the trunnions, 0.86 above the deck. It is saved at the angle at which the game fires: `rotation.z` is 0.98 for the mortar and 0.80 for the rack, and 0 is level. Set it anywhere from 0.61 to 1.22 (35 to 70 degrees) and it stays clear of the cheeks and the base.
@@ -31,6 +32,7 @@ Metres, y up.
   - The twin wheel has its origin in the hub of the wheel nearer to the captain. The second one is 1.30 ahead, on the far side of the stand. Both are children of `wheel` (`helm_1` and `helm_2`, which share one mesh), and so is the drum with its rope. Turning `wheel` turns all of it.
 - **Figureheads:** the origin lies where the foot of the trunk meets the stem. The figure looks along +z.
   - `figure` is all of it. It leans ahead when you turn it about x.
+  - All of it is weathered, with grime in the hollows and bright ridges. The version for ships has half as much, or the figure would vanish on the shaded side of the bow.
   - `lampbearer` also has `lamp`, a child of the part with its origin in the middle of the glass. The glass has a second material that glows by itself, and a light belongs at that place.
 - **Single rocket:** `rocket.gltf` is for the flight and has only the light version. It flies along +x, with its origin in the middle, its tail 0.40 behind that and the end of its stick 0.70.
 
@@ -43,15 +45,19 @@ One material for each file, except `lampbearer`, whose glass has a second one th
 | Part | Length x height x width | Triangles, refit | Triangles, ship |
 | --- | --- | --- | --- |
 | `smasher` | 2.07 x 0.90 x 1.18 | 60,816 | 3,944 |
+| `smasher2` | 2.07 x 0.90 x 1.18 | 66,168 | 4,160 |
+| `smasher3` | 2.07 x 0.90 x 1.18 | 67,460 | 3,844 |
 | `longGun` | 2.64 x 0.78 x 0.99 | 62,104 | 4,236 |
+| `longGun2` | 2.64 x 0.78 x 0.99 | 68,200 | 4,476 |
+| `longGun3` | 2.64 x 0.78 x 0.99 | 67,488 | 4,100 |
 | `chainGun` | 2.34 x 0.66 x 1.15 | 62,804 | 4,050 |
 | `mortar` | 2.01 x 1.76 x 1.42 | 54,728 | 5,126 |
 | `rocketRack` | 2.01 x 1.57 x 1.42 | 61,456 | 7,744 |
 | `rocket` | 1.40 x 0.09 x 0.09 | | 344 |
-| `oak` | 1.23 x 2.05 x 1.80 | 58,679 | 5,976 |
-| `brass` | 1.23 x 2.05 x 1.72 | 61,051 | 6,892 |
-| `antler` | 1.23 x 2.08 x 1.83 | 61,411 | 5,988 |
-| `twin` | 1.53 x 2.05 x 1.80 | 96,155 | 9,864 |
+| `oak` | 1.23 x 2.05 x 1.80 | 58,455 | 5,976 |
+| `brass` | 1.23 x 2.05 x 1.72 | 60,771 | 6,892 |
+| `antler` | 1.23 x 2.08 x 1.83 | 79,331 | 6,884 |
+| `twin` | 1.53 x 2.05 x 1.80 | 95,707 | 9,864 |
 | `chasers` | 2.03 x 1.25 x 0.74 | 51,091 | 2,772 |
 | `tern` | 1.75 x 1.75 x 0.98 | 50,040 | 3,628 |
 | `scroll` | 1.13 x 1.42 x 0.39 | 40,680 | 3,038 |
